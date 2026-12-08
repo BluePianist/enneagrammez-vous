@@ -138,3 +138,9 @@ h2:first-child { margin-top: 0; }
 .schema-point { fill: var(--point); stroke: var(--carte); stroke-width: 3; }
 .schema-legende { display: flex; align-items: center; justify-content: center; gap: 10px; margin-top: 8px; }
 .schema-pastille { width: 14px; height: 14px; border-radius: 50%; background: var(--point); box-shadow: 0 0 0 4px rgba(255, 92, 147, .3); }
+
+/* « Garder mon résultat dans mon espace » */
+.garder { margin-bottom: 16px; }
+.garder .note { margin: 8px 0 0; text-align: center; }
+.garder-ok { text-align: center; font-weight: 600; color: var(--accent); }
+.garder-ok a { color: inherit; }

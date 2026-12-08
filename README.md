@@ -1,7 +1,7 @@
 # Enneagrammez-vous
 
 Web app qui détermine ton type ennéagramme à l'aide d'un questionnaire de 30 affirmations.
-Elle fonctionne sur ordinateur et sur téléphone, entièrement dans le navigateur : aucune réponse n'est stockée ni envoyée.
+Elle fonctionne sur ordinateur et sur téléphone, entièrement dans le navigateur : aucune réponse n'est stockée ni envoyée. À la fin, un bouton facultatif « Garder mon résultat dans mon espace » envoie uniquement le résultat (type, aile, scores) à l'espace participante du Cercle des Femmes (booking.lecercledesfemmes.org/compte).
 À la fin du test, un récapitulatif du profil peut être téléchargé en PDF (généré dans le navigateur).
 
 ## Lancer l'app en local
