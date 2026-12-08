@@ -2,6 +2,7 @@ import { useMemo, useState } from 'react';
 import questionnaire from './data/questionnaire.json';
 import { calculerType, appliquerDepartage } from './lib/calcul.js';
 import { construireProfil } from './lib/profil.js';
+import GarderResultat, { donneesResultat } from './components/GarderResultat.jsx';
 import SchemaEnneagramme from './components/SchemaEnneagramme.jsx';
 import { CREDITS } from './lib/credits.js';
 
@@ -18,7 +19,7 @@ function melanger(liste) {
 }
 
 export default function App() {
-  // Tout reste en mémoire dans l'onglet : rien n'est stocké ni envoyé.
+  // Tout reste en mémoire dans l'onglet. Seul le résultat peut être envoyé, et seulement sur demande (« Garder mon résultat »).
   const [etape, setEtape] = useState('accueil');
   const [index, setIndex] = useState(0);
   const [reponses, setReponses] = useState({});
@@ -69,7 +70,7 @@ export default function App() {
         )}
       </main>
       <footer className="pied">
-        Aucune donnée n'est enregistrée ni envoyée : tes réponses restent dans cet onglet et disparaissent quand tu le fermes.
+        Tes réponses restent dans cet onglet et disparaissent quand tu le fermes. Si tu le souhaites, tu peux garder ton résultat (jamais tes réponses) dans ton espace du Cercle des Femmes.
       </footer>
     </div>
   );
@@ -215,6 +216,7 @@ function Resultats({ reponses, typeChoisi, onChoisirType, onRecommencer }) {
         </button>
         <button className="bouton secondaire" onClick={onRecommencer}>Refaire le test</button>
       </div>
+      <GarderResultat donnees={donneesResultat(profil, resultat)} />
     </>
   );
 }
